@@ -1,0 +1,5 @@
+{
+    "cmake.sourceDirectory": "/Users/adityakumar/Research/sdo/zk-experiments/zookeeper/zookeeper-client/zookeeper-client-c",
+    "java.compile.nullAnalysis.mode": "automatic",
+    "java.configuration.updateBuildConfiguration": "interactive"
+}
